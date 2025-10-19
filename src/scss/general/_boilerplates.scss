@@ -1,0 +1,17 @@
+@use "../variables/" as v;
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Rubik", Arial, Helvetica, sans-serif;
+}
+
+body {
+  width: 100vw;
+  min-height: 100vh;
+  background: var(--gray-app-bg);
+  overflow-x: hidden;
+}

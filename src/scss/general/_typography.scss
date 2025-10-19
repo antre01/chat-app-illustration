@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+h1 {
+  font-size: 2.75rem;
+  font-weight: 500;
+  color: var(--main-heading);
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--white);
+}
+
+h3 {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--white);
+}
+
+p {
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--right-chat-paragraph);
+  line-height: 1.7;
+}
+
+label {
+  font-size: 0.5rem;
+  font-weight: 400;
+  color: var(--white);
+}
+
+input[type="radio"] {
+  appearance: none;
+  width: 0.75rem;
+  height: 0.75rem;
+  border: 0.06rem solid var(--top-sub-heading);
+  border-radius: 50%;
+  position: relative;
+}
